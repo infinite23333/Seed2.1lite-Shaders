@@ -1,7 +1,11 @@
 # 極光光影 Aurora Shaders
 
+# Seed2.1lite做的光影，爲了測試奶黃包的性能
+
 一套為 **Sodium + Iris Shaders** 新版 Minecraft 設計的自訂 GLSL 光影包，延遲渲染管線，
 兼顧畫質與效能。純用戶端光影，伺服器不需要安裝。
+
+# 沒見過光影需要在伺服器安裝
 
 ## 內建功能
 
