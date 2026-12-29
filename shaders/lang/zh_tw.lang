@@ -1,0 +1,8 @@
+# Aurora Shaders — 繁體中文
+pack.name=極光光影 (Aurora Shaders)
+
+section.lighting=光照
+section.clouds=雲層
+section.reflections=反射
+section.fog=霧氣與大氣
+section.grade=色彩調校

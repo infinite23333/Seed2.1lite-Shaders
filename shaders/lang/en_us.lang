@@ -1,0 +1,8 @@
+# Aurora Shaders — English
+pack.name=Aurora Shaders
+
+section.lighting=Lighting
+section.clouds=Clouds
+section.reflections=Reflections
+section.fog=Fog & Atmosphere
+section.grade=Color Grading
